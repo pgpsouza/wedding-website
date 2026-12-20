@@ -1,0 +1,14 @@
+{
+  "name": "wedding-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site para convidados escolherem e pagarem presentes do casamento",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "echo \"Sem testes ainda\""
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
