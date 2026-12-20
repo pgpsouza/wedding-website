@@ -1,0 +1,782 @@
+[
+  {
+    "id": "jogo-de-panelas",
+    "name": "Jogo de panelas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "aparelho-de-jantar",
+    "name": "Aparelho de jantar",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "jogo-de-talheres",
+    "name": "Jogo de talheres",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "copos-e-tacas",
+    "name": "Copos e taças",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "utensilios-de-cozinha",
+    "name": "Utensílios de cozinha",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "jogo-de-facas",
+    "name": "Jogo de facas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "liquidificador",
+    "name": "Liquidificador",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "air-fryer",
+    "name": "Air fryer",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "batedeira",
+    "name": "Batedeira",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cafeteira",
+    "name": "Cafeteira",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "sanduicheira",
+    "name": "Sanduicheira",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "torradeira",
+    "name": "Torradeira",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "micro-ondas",
+    "name": "Micro-ondas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "panela-de-pressao",
+    "name": "Panela de pressão",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "panela-eletrica-de-arroz",
+    "name": "Panela elétrica de arroz",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "chaleira-eletrica",
+    "name": "Chaleira elétrica",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "escorredor-de-loucas",
+    "name": "Escorredor de louças",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "potes-hermeticos",
+    "name": "Potes herméticos",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "tabuas-de-corte",
+    "name": "Tábuas de corte",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "assadeiras-e-formas",
+    "name": "Assadeiras e formas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "travessas",
+    "name": "Travessas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "saladeira",
+    "name": "Saladeira",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "jarra-de-agua",
+    "name": "Jarra de água",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "garrafa-termica",
+    "name": "Garrafa térmica",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "ralador",
+    "name": "Ralador",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "abridor-de-latas-e-saca-rolhas",
+    "name": "Abridor de latas e saca-rolhas",
+    "description": "",
+    "category": "kitchen",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "jogos-de-cama",
+    "name": "Jogos de cama",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "edredom",
+    "name": "Edredom",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "travesseiros",
+    "name": "Travesseiros",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cobertor",
+    "name": "Cobertor",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "protetor-de-colchao",
+    "name": "Protetor de colchão",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "protetores-de-travesseiro",
+    "name": "Protetores de travesseiro",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "colcha",
+    "name": "Colcha",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "manta-decorativa",
+    "name": "Manta decorativa",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cortinas",
+    "name": "Cortinas",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cabides",
+    "name": "Cabides",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "organizadores-de-guarda-roupa",
+    "name": "Organizadores de guarda-roupa",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "criados-mudos",
+    "name": "Criados-mudos",
+    "description": "",
+    "category": "bedroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "jogo-de-toalhas-de-banho",
+    "name": "Jogo de toalhas de banho",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "toalhas-de-rosto",
+    "name": "Toalhas de rosto",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "tapetes-de-banheiro",
+    "name": "Tapetes de banheiro",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cesto-de-roupa-suja",
+    "name": "Cesto de roupa suja",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "lixeira",
+    "name": "Lixeira",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "porta-sabonete",
+    "name": "Porta-sabonete",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "porta-escovas",
+    "name": "Porta-escovas",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "organizador-de-banheiro",
+    "name": "Organizador de banheiro",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "suporte-para-papel-higienico",
+    "name": "Suporte para papel higiênico",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "roupoes-de-banho",
+    "name": "Roupões de banho",
+    "description": "",
+    "category": "bathroom",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "ferro-de-passar-roupa",
+    "name": "Ferro de passar roupa",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "tabua-de-passar",
+    "name": "Tábua de passar",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "aspirador-de-po",
+    "name": "Aspirador de pó",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "vassoura-e-rodo",
+    "name": "Vassoura e rodo",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "baldes",
+    "name": "Baldes",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "pa-de-lixo",
+    "name": "Pá de lixo",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "varal-de-chao",
+    "name": "Varal de chão",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "cesto-de-roupas",
+    "name": "Cesto de roupas",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "mop",
+    "name": "Mop",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "kit-de-panos-de-limpeza",
+    "name": "Kit de panos de limpeza",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "organizadores",
+    "name": "Organizadores",
+    "description": "",
+    "category": "laundry-cleaning",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "almofadas",
+    "name": "Almofadas",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "mantas-para-sofa",
+    "name": "Mantas para sofá",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "quadros-decorativos",
+    "name": "Quadros decorativos",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "relogio-de-parede",
+    "name": "Relógio de parede",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "luminarias",
+    "name": "Luminárias",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "vasos-decorativos",
+    "name": "Vasos decorativos",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "tapete",
+    "name": "Tapete",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "bandejas",
+    "name": "Bandejas",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "porta-retratos",
+    "name": "Porta-retratos",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "espelhos",
+    "name": "Espelhos",
+    "description": "",
+    "category": "living-room-decor",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "geladeira",
+    "name": "Geladeira",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "maquina-de-lavar-roupa",
+    "name": "Máquina de lavar roupa",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "fogao-ou-cooktop",
+    "name": "Fogão ou cooktop",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "forno-eletrico",
+    "name": "Forno elétrico",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "televisao",
+    "name": "Televisão",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "purificador-de-agua",
+    "name": "Purificador de água",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "ventilador",
+    "name": "Ventilador",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "ar-condicionado",
+    "name": "Ar-condicionado",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  },
+  {
+    "id": "robo-aspirador",
+    "name": "Robô aspirador",
+    "description": "",
+    "category": "appliances",
+    "price": null,
+    "image": "",
+    "referenceUrl": "",
+    "maxInstallments": null
+  }
+]

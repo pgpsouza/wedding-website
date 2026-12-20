@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kitchen",
+    "name": "Cozinha",
+    "image": "/images/gifts/kitchen.webp"
+  },
+  {
+    "id": "bedroom",
+    "name": "Quarto",
+    "image": "/images/gifts/bedroom.webp"
+  },
+  {
+    "id": "bathroom",
+    "name": "Banheiro",
+    "image": "/images/gifts/bathroom.webp"
+  },
+  {
+    "id": "laundry-cleaning",
+    "name": "Lavanderia e limpeza",
+    "image": "/images/gifts/laundry-cleaning.webp"
+  },
+  {
+    "id": "living-room-decor",
+    "name": "Sala e decoração",
+    "image": "/images/gifts/living-room-decor.webp"
+  },
+  {
+    "id": "appliances",
+    "name": "Eletrodomésticos e itens maiores",
+    "image": "/images/gifts/appliances.webp"
+  }
+]
