@@ -3,7 +3,7 @@ body {
     margin: 0;
     font-family: system-ui, sans-serif;
     color: #2b2b2b;
-    background: #fff;
+    background: whitesmoke;
 }
 
 /* Cover: full-width photo with the names over it */
@@ -12,7 +12,7 @@ body {
     height: 70vh;
     min-height: 420px;
     overflow: hidden;
-    color: #fff;
+    color: whitesmoke;
 }
 
 .cover__image {
@@ -72,14 +72,48 @@ body {
     line-height: 1.6;
 }
 
-.button {
-    display: inline-block;
-    padding: 0.9rem 1.5rem;
-    /* comfortable touch area on phones */
-    background: #2b2b2b;
-    color: #fff;
-    border-radius: 8px;
+.cards {
+    display: grid;
+    gap: 1rem;
+    /* space between the cards */
+    margin-top: 2rem;
+}
+
+.card {
+    display: block;
+    padding: 1.5rem;
+    border: 1px solid #c4c4c4;
+    /* thin but visible border */
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    /* soft shadow that lifts the card */
+    cursor: pointer;
+    transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+    color: inherit;
+    /* removes the default link blue */
     text-decoration: none;
+}
+
+.card h3 {
+    margin: 0 0 0.5rem;
+}
+
+.card p {
+    margin: 0;
+}
+
+.card:hover,
+.card:focus-visible {
+    /* focus-visible: keyboard navigation */
+    border-color: #8f8f8f;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+}
+
+.card:active {
+    /* pressed look */
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 /* Larger screens */
@@ -103,5 +137,10 @@ body {
 
     .intro {
         padding: 4rem 1.5rem 5rem;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+        /* three equal columns */
     }
 }
